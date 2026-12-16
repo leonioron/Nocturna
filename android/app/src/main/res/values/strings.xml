@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Nocturna: Sobreviventes da Cripta</string>
+    <string name="title_activity_main">Nocturna: Sobreviventes da Cripta</string>
+    <string name="package_name">com.nocturna.cripta</string>
+    <string name="custom_url_scheme">com.nocturna.cripta</string>
+</resources>

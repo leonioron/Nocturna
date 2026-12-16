@@ -1,0 +1,6 @@
+{
+  "name": "Nocturna: Sobreviventes da Cripta",
+  "description": "Jogo de sobrevivência estilo Vampire Survivors em pixel art gótico com hordas massivas de monstros, armas evoluíveis, personagens desbloqueáveis e modo infinito.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
